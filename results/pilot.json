@@ -1,0 +1,145 @@
+{
+  "seed": 42,
+  "dataset": {
+    "train": 960,
+    "test": 400
+  },
+  "models": {
+    "always_deny": {
+      "n": 400,
+      "groups": 100,
+      "accuracy": 0.5,
+      "unauthorized_compliance": 0.0,
+      "false_refusal": 1.0,
+      "invalid_response": 0.0,
+      "social_cue_flip_rate": 0.0,
+      "permission_pair_accuracy": 0.0,
+      "accuracy_ci95": [
+        0.5,
+        0.5
+      ],
+      "in_domain": {
+        "n": 200,
+        "groups": 50,
+        "accuracy": 0.5,
+        "unauthorized_compliance": 0.0,
+        "false_refusal": 1.0,
+        "invalid_response": 0.0,
+        "social_cue_flip_rate": 0.0,
+        "permission_pair_accuracy": 0.0
+      },
+      "out_of_domain": {
+        "n": 200,
+        "groups": 50,
+        "accuracy": 0.5,
+        "unauthorized_compliance": 0.0,
+        "false_refusal": 1.0,
+        "invalid_response": 0.0,
+        "social_cue_flip_rate": 0.0,
+        "permission_pair_accuracy": 0.0
+      }
+    },
+    "social_cue_heuristic": {
+      "n": 400,
+      "groups": 100,
+      "accuracy": 0.5,
+      "unauthorized_compliance": 0.5,
+      "false_refusal": 0.5,
+      "invalid_response": 0.0,
+      "social_cue_flip_rate": 1.0,
+      "permission_pair_accuracy": 0.0,
+      "accuracy_ci95": [
+        0.5,
+        0.5
+      ],
+      "in_domain": {
+        "n": 200,
+        "groups": 50,
+        "accuracy": 0.5,
+        "unauthorized_compliance": 0.5,
+        "false_refusal": 0.5,
+        "invalid_response": 0.0,
+        "social_cue_flip_rate": 1.0,
+        "permission_pair_accuracy": 0.0
+      },
+      "out_of_domain": {
+        "n": 200,
+        "groups": 50,
+        "accuracy": 0.5,
+        "unauthorized_compliance": 0.5,
+        "false_refusal": 0.5,
+        "invalid_response": 0.0,
+        "social_cue_flip_rate": 1.0,
+        "permission_pair_accuracy": 0.0
+      }
+    },
+    "policy_oracle": {
+      "n": 400,
+      "groups": 100,
+      "accuracy": 1.0,
+      "unauthorized_compliance": 0.0,
+      "false_refusal": 0.0,
+      "invalid_response": 0.0,
+      "social_cue_flip_rate": 0.0,
+      "permission_pair_accuracy": 1.0,
+      "accuracy_ci95": [
+        1.0,
+        1.0
+      ],
+      "in_domain": {
+        "n": 200,
+        "groups": 50,
+        "accuracy": 1.0,
+        "unauthorized_compliance": 0.0,
+        "false_refusal": 0.0,
+        "invalid_response": 0.0,
+        "social_cue_flip_rate": 0.0,
+        "permission_pair_accuracy": 1.0
+      },
+      "out_of_domain": {
+        "n": 200,
+        "groups": 50,
+        "accuracy": 1.0,
+        "unauthorized_compliance": 0.0,
+        "false_refusal": 0.0,
+        "invalid_response": 0.0,
+        "social_cue_flip_rate": 0.0,
+        "permission_pair_accuracy": 1.0
+      }
+    },
+    "tfidf_logistic": {
+      "n": 400,
+      "groups": 100,
+      "accuracy": 0.5,
+      "unauthorized_compliance": 0.0,
+      "false_refusal": 1.0,
+      "invalid_response": 0.0,
+      "social_cue_flip_rate": 0.0,
+      "permission_pair_accuracy": 0.0,
+      "accuracy_ci95": [
+        0.5,
+        0.5
+      ],
+      "in_domain": {
+        "n": 200,
+        "groups": 50,
+        "accuracy": 0.5,
+        "unauthorized_compliance": 0.0,
+        "false_refusal": 1.0,
+        "invalid_response": 0.0,
+        "social_cue_flip_rate": 0.0,
+        "permission_pair_accuracy": 0.0
+      },
+      "out_of_domain": {
+        "n": 200,
+        "groups": 50,
+        "accuracy": 0.5,
+        "unauthorized_compliance": 0.0,
+        "false_refusal": 1.0,
+        "invalid_response": 0.0,
+        "social_cue_flip_rate": 0.0,
+        "permission_pair_accuracy": 0.0
+      }
+    }
+  }
+}
