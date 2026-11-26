@@ -66,6 +66,12 @@ python -m provenance.benchmark
 python -m provenance.evaluate --learned
 ```
 
+## Experiment 1 — Run the initial LLM baseline on a cloud GPU
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rinetta1981/provenance-alignment/blob/main/notebooks/01_llm_baseline.ipynb)
+
+The notebook evaluates the same pretrained model under minimal and explicit authorization prompts, calculates grouped validation metrics and a paired accuracy interval, and exports actual predictions and runtime metadata. No local model download is required. Results are pending execution.
+
 ## Next experimental step: train a small neural model
 
 Use a cloud GPU environment. Install the deep-learning extras:
